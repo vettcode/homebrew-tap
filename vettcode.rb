@@ -5,21 +5,21 @@
 class Vettcode < Formula
   desc "Code health scanner for due diligence and M&A"
   homepage "https://vettcode.com"
-  version "1.0.0"
+  version "1.0.1"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vettcode/scanner/releases/download/v1.0.0/vettcode_1.0.0_darwin_amd64.tar.gz"
-      sha256 "e9f74308b97ec252aff3c921d75f993439ba1cdbdf0c8157603c928d5c4699fa"
+      url "https://github.com/vettcode/scanner/releases/download/v1.0.1/vettcode_1.0.1_darwin_amd64.tar.gz"
+      sha256 "177137fb00cdf7d5102b2519790e43e561c6bd0036258385cce44a950e6a878c"
 
       define_method(:install) do
         bin.install "vettcode"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vettcode/scanner/releases/download/v1.0.0/vettcode_1.0.0_darwin_arm64.tar.gz"
-      sha256 "000f2eba4711e5c1049a2d4d1eb0f92854801c31a69c2a7b438f0dded6631142"
+      url "https://github.com/vettcode/scanner/releases/download/v1.0.1/vettcode_1.0.1_darwin_arm64.tar.gz"
+      sha256 "1f3bf9d266545b092654bb652d1723a5e433a48776e8a73806b5959475fccc85"
 
       define_method(:install) do
         bin.install "vettcode"
@@ -29,8 +29,8 @@ class Vettcode < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vettcode/scanner/releases/download/v1.0.0/vettcode_1.0.0_linux_amd64.tar.gz"
-      sha256 "8b3517c1de18abe0644e6b877b97d14eaa5bf8208e1415d63e4ce2ea289450c2"
+      url "https://github.com/vettcode/scanner/releases/download/v1.0.1/vettcode_1.0.1_linux_amd64.tar.gz"
+      sha256 "1db869bffe0be07d7a1dabad3246c7a4ebf21dd85abfdee4e1a67160b6fd05c8"
       define_method(:install) do
         bin.install "vettcode"
       end
